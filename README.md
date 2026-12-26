@@ -1,28 +1,24 @@
-# \# Stable Diffusion Forge – Clean UI
+# Stable Diffusion Forge – Clean UI
 
-# 
+A cleaner and more minimal user interface for **Stable Diffusion WebUI Forge**.
 
-# A simplified Stable Diffusion Forge interface with unnecessary UI elements removed while preserving core functionality.
+This project focuses on simplifying the Forge interface by removing unnecessary UI elements while keeping the core generation functionality intact.
 
-# 
+## Removed UI Elements
 
-# \### Changes
+- Refiner accordion (UI hidden; backend functionality preserved).
+- Textual Inversion tab from Extra Networks.
+- Checkpoints tab from Extra Networks.
+- Other unnecessary interface elements selected for removal.
 
-# \- Removed unused UI tabs and controls.
+## Important
 
-# \- Removed the Refiner UI while preserving its backend functionality.
+This project modifies the **user interface only**.
 
-# \- Removed Textual Inversion and Checkpoints tabs from Extra Networks.
+It does not aim to change the image generation process, sampling algorithms, model loading, or other core Forge functionality.
 
-# \- Kept LoRA support.
+## Compatibility
 
-# \- Preserved existing extensions and Always-on scripts.
+Designed for **Stable Diffusion WebUI Forge**.
 
-# \- Cleaned up unnecessary interface elements.
-
-# 
-
-# \### Important
-
-# \*\*UI modifications only.\*\* No changes to the generation backend, sampling algorithms, model loading, or core Forge functionality.
-
+Apply the modified files to the corresponding locations in your Forge installation, keeping the original folder structure.
